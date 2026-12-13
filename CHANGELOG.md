@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Fixed: `print` quotes scalar text values that start with a literal apostrophe so re-parsing preserves the apostrophe and the following assignments.
+- Fixed: `print` preserves array items with a tab before a hash when the output is parsed back as dotenv text.
 
 - Fixed: `check --schema <file>` (and the other `--schema` commands) report a schema that cannot be loaded as one `env-saaf: cannot load schema <path>: <reason>` line, exit 2, without Node's multi-line `Require stack:` block; the JSON `error` string is the same single line (fixes #578).
 - Fixed: `validateSchema` rejects numeric, boolean and bigint defaults for `date` rules, naming the key before environment validation. Date objects and date strings remain supported (fixes #577).
