@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Docs: fix broken links to the environment-loading and migration guides in the Spanish, Hindi, and Simplified Chinese READMEs.
+
 - Fixed: `print` quotes scalar text values that start with a literal apostrophe so re-parsing preserves the apostrophe and the following assignments.
 - Fixed: `print` preserves array items with a tab before a hash when the output is parsed back as dotenv text.
 
